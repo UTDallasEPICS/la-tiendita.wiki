@@ -1,8 +1,8 @@
 # User Workflow
 
 ## Table of Contents
-1. [Role](#role)
-2. [Pages](#pages)
+1. [User Role](#user-role)
+2. [User Section Pages](#user-section-pages)
     1. [Home page](#1-home-page)
     2. [Login page](#2-login-page)
     3. [About page](#3-about-page)
@@ -11,7 +11,7 @@
     6. [Take survey page](#6-take-survey-page)
     7. [Results page](#7-results-page)
 
-## Role
+## User Role
 The regular user of the application are the students applying for the internship program. They can also be anyone who is interested in their career aptitude and want to take it despite not being in the program. 
 
 Regular user can: 
@@ -19,7 +19,7 @@ Regular user can:
 - Take the available surveys. 
 - See the profile to keep track of their personal info, the surveys they have taken, and the resulting analysis from their response. 
 
-## Pages
+## User Section Pages
 ### 1. Home page 
 - First page to see when the user visits the application. 
 - The user can login/signup by hitting the ```Log in``` button, navigating to login page.
